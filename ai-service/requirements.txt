@@ -1,0 +1,18 @@
+# install torch/torchvision first from the CPU index (see README)
+timm
+grad-cam
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+numpy
+pandas
+pytesseract
+pymupdf
+chromadb
+ollama
+httpx
+python-dotenv
+scikit-learn==1.6.1
+xgboost==3.4.1
+joblib

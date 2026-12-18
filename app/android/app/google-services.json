@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79498377708",
+    "project_id": "hayatiq",
+    "storage_bucket": "hayatiq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79498377708:android:7f5a6fe1d75c14733ea8c9",
+        "android_client_info": {
+          "package_name": "com.hayatiq.hayatiq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZQdsIHpHPKFIXfpIK91q-nJU2I-qSMmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,73 @@
+{
+  "name": "heart",
+  "best_algorithm": "rf",
+  "cv_auc": {
+    "logreg": 0.9125097125097126,
+    "rf": 0.9145169645169645,
+    "xgb": 0.9022792022792023
+  },
+  "test_auc": 0.8755411255411255,
+  "brier": 0.14716615730250687,
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "feature_importance": {
+    "ca": 0.0436,
+    "oldpeak": 0.0214,
+    "thal": 0.02,
+    "sex": 0.0144,
+    "slope": 0.0095,
+    "exang": 0.005,
+    "age": 0.0019,
+    "fbs": -0.0005,
+    "cp": -0.0009,
+    "thalach": -0.0037,
+    "restecg": -0.0038,
+    "chol": -0.0047,
+    "trestbps": -0.0054
+  },
+  "medians": {
+    "age": 55.5,
+    "sex": 1.0,
+    "cp": 1.0,
+    "trestbps": 130.0,
+    "chol": 240.5,
+    "fbs": 0.0,
+    "restecg": 1.0,
+    "thalach": 152.5,
+    "exang": 0.0,
+    "oldpeak": 0.8,
+    "slope": 1.0,
+    "ca": 0.0,
+    "thal": 2.0
+  },
+  "zero_as_missing": [],
+  "risk_bands": {
+    "low": [
+      0,
+      0.33
+    ],
+    "moderate": [
+      0.33,
+      0.66
+    ],
+    "high": [
+      0.66,
+      1.0
+    ]
+  },
+  "n_train": 241,
+  "n_test": 61
+}

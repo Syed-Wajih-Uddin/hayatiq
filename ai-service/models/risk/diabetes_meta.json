@@ -1,0 +1,64 @@
+{
+  "name": "diabetes",
+  "best_algorithm": "logreg",
+  "cv_auc": {
+    "logreg": 0.8443812292358803,
+    "rf": 0.8301647286821705,
+    "xgb": 0.8116694352159468
+  },
+  "test_auc": 0.8116666666666666,
+  "brier": 0.17263773421616221,
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "feature_importance": {
+    "Glucose": 0.1607,
+    "BMI": 0.0309,
+    "Pregnancies": 0.0264,
+    "DiabetesPedigreeFunction": 0.0104,
+    "Age": 0.0059,
+    "BloodPressure": 0.0009,
+    "Insulin": 0.0009,
+    "SkinThickness": 0.0004
+  },
+  "medians": {
+    "Pregnancies": 3.0,
+    "Glucose": 117.0,
+    "BloodPressure": 72.0,
+    "SkinThickness": 29.0,
+    "Insulin": 125.0,
+    "BMI": 32.3,
+    "DiabetesPedigreeFunction": 0.3725,
+    "Age": 29.0
+  },
+  "zero_as_missing": [
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI"
+  ],
+  "risk_bands": {
+    "low": [
+      0,
+      0.33
+    ],
+    "moderate": [
+      0.33,
+      0.66
+    ],
+    "high": [
+      0.66,
+      1.0
+    ]
+  },
+  "n_train": 614,
+  "n_test": 154
+}

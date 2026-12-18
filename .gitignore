@@ -1,0 +1,47 @@
+# ---------- Secrets: never upload ----------
+.env
+.env.*
+!.env.example
+secrets/
+*-firebase.json
+*adminsdk*.json
+*service-account*.json
+*.jks
+*.keystore
+key.properties
+
+# ---------- Backend (Node.js) ----------
+backend/node_modules/
+backend/uploads/*
+!backend/uploads/.gitkeep
+npm-debug.log*
+
+# ---------- AI service (Python) ----------
+__pycache__/
+*.pyc
+.venv/
+venv/
+ai-service/logs/
+ai-service/rag_store/
+ai-service/uploads/
+
+# ---------- Flutter app ----------
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.pub-cache/
+app/.pub/
+app/android/.gradle/
+app/android/local.properties
+app/android/app/.cxx/
+app/ios/Pods/
+app/ios/Flutter/Generated.xcconfig
+
+# ---------- Editors and OS ----------
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log

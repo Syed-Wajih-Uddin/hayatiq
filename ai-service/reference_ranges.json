@@ -1,0 +1,462 @@
+{
+ "Hemoglobin": {
+  "names": [
+   "(?<!corpuscular )(?<!glycated )(?<!glycosylated )h(?:a)?emoglobin(?!\\s*a1c)(?! conc)",
+   "\\bhgb\\b",
+   "\\bhb\\b(?!\\s*a1c)"
+  ],
+  "unit": "g/dL",
+  "male": [
+   13.5,
+   17.5
+  ],
+  "female": [
+   12.0,
+   15.5
+  ],
+  "critical": [
+   7.0,
+   20.0
+  ],
+  "low_note": "Below the usual range. This can be associated with anemia (for example iron deficiency, blood loss or vitamin deficiency).",
+  "high_note": "Above the usual range. This can happen with dehydration, smoking, living at altitude or some blood disorders."
+ },
+ "WBC": {
+  "names": [
+   "\\bwbc\\b",
+   "total (?:leu[ck]ocyte|leukocyte|white blood cell)s? count",
+   "\\btlc\\b",
+   "white blood cells?",
+   "leu[ck]ocytes?"
+  ],
+  "unit": "x10^3/uL",
+  "range": [
+   4.0,
+   11.0
+  ],
+  "critical": [
+   2.0,
+   30.0
+  ],
+  "scale_if_above": [
+   100,
+   1000
+  ],
+  "low_note": "Low white cells can follow viral infections or some medicines and sometimes reflect bone-marrow problems.",
+  "high_note": "High white cells often point to infection or inflammation, and can also be caused by stress or some medicines."
+ },
+ "Platelets": {
+  "names": [
+   "platelets?(?: count)?",
+   "\\bplt\\b"
+  ],
+  "unit": "x10^3/uL",
+  "range": [
+   150,
+   450
+  ],
+  "critical": [
+   50,
+   1000
+  ],
+  "scale_if_above": [
+   1000,
+   1000
+  ],
+  "low_note": "Low platelets can be linked to viral infections such as dengue, some medicines or immune conditions and can raise bleeding risk.",
+  "high_note": "High platelets can occur with iron deficiency, infection or inflammation."
+ },
+ "RBC": {
+  "names": [
+   "\\brbc\\b",
+   "red blood cells?(?: count)?",
+   "red cell count"
+  ],
+  "unit": "million/uL",
+  "male": [
+   4.5,
+   5.9
+  ],
+  "female": [
+   4.1,
+   5.1
+  ],
+  "low_note": "A low red cell count goes along with anemia.",
+  "high_note": "A high red cell count can occur with dehydration, smoking or altitude."
+ },
+ "Hematocrit": {
+  "names": [
+   "h(?:a)?ematocrit",
+   "\\bhct\\b",
+   "\\bpcv\\b",
+   "packed cell volume"
+  ],
+  "unit": "%",
+  "male": [
+   41,
+   53
+  ],
+  "female": [
+   36,
+   46
+  ],
+  "low_note": "Low hematocrit goes along with anemia.",
+  "high_note": "High hematocrit can be due to dehydration or other causes."
+ },
+ "MCV": {
+  "names": [
+   "\\bmcv\\b",
+   "mean corpuscular volume"
+  ],
+  "unit": "fL",
+  "range": [
+   80,
+   100
+  ],
+  "low_note": "Small red cells (low MCV) are common in iron deficiency or thalassemia trait.",
+  "high_note": "Large red cells (high MCV) can be linked to B12 or folate deficiency, alcohol or thyroid problems."
+ },
+ "MCH": {
+  "names": [
+   "\\bmch\\b(?!c)",
+   "mean corpuscular h(?:a)?emoglobin(?! conc)"
+  ],
+  "unit": "pg",
+  "range": [
+   27,
+   33
+  ],
+  "low_note": "Low MCH usually goes with iron-deficiency-type anemia.",
+  "high_note": "High MCH can accompany large red cells."
+ },
+ "MCHC": {
+  "names": [
+   "\\bmchc\\b",
+   "mean corpuscular h(?:a)?emoglobin conc\\w*"
+  ],
+  "unit": "g/dL",
+  "range": [
+   32,
+   36
+  ],
+  "low_note": "Low MCHC can accompany iron deficiency.",
+  "high_note": "High MCHC is uncommon and can be a lab artefact."
+ },
+ "ESR": {
+  "names": [
+   "\\besr\\b",
+   "erythrocyte sedimentation rate"
+  ],
+  "unit": "mm/hr",
+  "male": [
+   0,
+   15
+  ],
+  "female": [
+   0,
+   20
+  ],
+  "low_note": "A low ESR is usually not a concern.",
+  "high_note": "A raised ESR is non-specific and suggests inflammation or infection somewhere in the body."
+ },
+ "Glucose": {
+  "names": [
+   "glucose",
+   "blood sugar",
+   "\\bfbs\\b",
+   "\\bfbg\\b",
+   "fasting blood sugar"
+  ],
+  "unit": "mg/dL",
+  "range": [
+   70,
+   99
+  ],
+  "critical": [
+   54,
+   400
+  ],
+  "mmol_factor": 18.016,
+  "low_note": "Low blood sugar can cause shakiness, sweating and confusion and should be treated promptly.",
+  "high_note": "Above the normal fasting range. Repeated values of 126 mg/dL or more (fasting) can indicate diabetes; 100-125 suggests pre-diabetes. A doctor should confirm."
+ },
+ "HbA1c": {
+  "names": [
+   "hba1c",
+   "hb ?a1c",
+   "glyc(?:o)?sylated h(?:a)?emoglobin",
+   "glycated h(?:a)?emoglobin"
+  ],
+  "unit": "%",
+  "range": [
+   4.0,
+   5.6
+  ],
+  "low_note": "Low HbA1c is uncommon and can have several causes.",
+  "high_note": "5.7-6.4% suggests pre-diabetes and 6.5% or more is in the diabetes range. A doctor should confirm."
+ },
+ "Total Cholesterol": {
+  "names": [
+   "total cholesterol",
+   "(?<!hdl )(?<!ldl )(?<!vldl )(?<!hdl-)(?<!ldl-)\\bcholesterol\\b(?! ?(?:hdl|ldl))"
+  ],
+  "unit": "mg/dL",
+  "range": [
+   0,
+   200
+  ],
+  "mmol_factor": 38.67,
+  "low_note": "Low cholesterol is rarely a concern.",
+  "high_note": "High cholesterol raises long-term heart and stroke risk. Diet, exercise and sometimes medicine help."
+ },
+ "LDL": {
+  "names": [
+   "\\bldl\\b(?:[- ]c(?:holesterol)?)?",
+   "low density lipoprotein"
+  ],
+  "unit": "mg/dL",
+  "range": [
+   0,
+   129
+  ],
+  "mmol_factor": 38.67,
+  "low_note": "Low LDL is generally favourable.",
+  "high_note": "High LDL ('bad') cholesterol raises long-term heart and stroke risk."
+ },
+ "HDL": {
+  "names": [
+   "\\bhdl\\b(?:[- ]c(?:holesterol)?)?",
+   "high density lipoprotein"
+  ],
+  "unit": "mg/dL",
+  "male": [
+   40,
+   200
+  ],
+  "female": [
+   50,
+   200
+  ],
+  "mmol_factor": 38.67,
+  "low_note": "Low HDL ('good') cholesterol is linked to higher heart risk; exercise and healthy fats can raise it.",
+  "high_note": "High HDL is generally favourable."
+ },
+ "Triglycerides": {
+  "names": [
+   "triglycerides?",
+   "\\btg\\b",
+   "\\btgs\\b"
+  ],
+  "unit": "mg/dL",
+  "range": [
+   0,
+   150
+  ],
+  "mmol_factor": 88.57,
+  "low_note": "Low triglycerides are rarely a concern.",
+  "high_note": "High triglycerides are linked to sugary or fatty diets, alcohol, diabetes and low activity."
+ },
+ "Creatinine": {
+  "names": [
+   "creatinine"
+  ],
+  "unit": "mg/dL",
+  "male": [
+   0.7,
+   1.3
+  ],
+  "female": [
+   0.6,
+   1.1
+  ],
+  "umol_factor": 88.4,
+  "low_note": "Low creatinine can reflect low muscle mass.",
+  "high_note": "High creatinine can indicate reduced kidney function or dehydration and should be reviewed by a doctor."
+ },
+ "Urea": {
+  "names": [
+   "blood urea(?! nitrogen)",
+   "\\burea\\b(?! nitrogen)",
+   "serum urea"
+  ],
+  "unit": "mg/dL",
+  "range": [
+   15,
+   45
+  ],
+  "low_note": "Low urea is usually not a concern.",
+  "high_note": "High urea can reflect dehydration, high protein intake or reduced kidney function."
+ },
+ "BUN": {
+  "names": [
+   "\\bbun\\b",
+   "blood urea nitrogen",
+   "urea nitrogen"
+  ],
+  "unit": "mg/dL",
+  "range": [
+   7,
+   20
+  ],
+  "low_note": "Low BUN is usually not a concern.",
+  "high_note": "High BUN can reflect dehydration or reduced kidney function."
+ },
+ "ALT": {
+  "names": [
+   "\\balt\\b",
+   "\\bsgpt\\b",
+   "alanine (?:amino)?transferase"
+  ],
+  "unit": "U/L",
+  "range": [
+   7,
+   55
+  ],
+  "low_note": "Low ALT is not a concern.",
+  "high_note": "High ALT suggests liver irritation (fatty liver, hepatitis, medicines, alcohol)."
+ },
+ "AST": {
+  "names": [
+   "\\bast\\b",
+   "\\bsgot\\b",
+   "aspartate (?:amino)?transferase"
+  ],
+  "unit": "U/L",
+  "range": [
+   10,
+   40
+  ],
+  "low_note": "Low AST is not a concern.",
+  "high_note": "High AST can come from the liver, muscles or heart and should be interpreted with other tests."
+ },
+ "ALP": {
+  "names": [
+   "\\balp\\b",
+   "alkaline phosphatase"
+  ],
+  "unit": "U/L",
+  "range": [
+   44,
+   147
+  ],
+  "low_note": "Low ALP is uncommon and can have several causes.",
+  "high_note": "High ALP can relate to liver, bile ducts or bones."
+ },
+ "Bilirubin (total)": {
+  "names": [
+   "total bilirubin",
+   "bilirubin[ ,]*total",
+   "\\bbilirubin\\b"
+  ],
+  "unit": "mg/dL",
+  "range": [
+   0.1,
+   1.2
+  ],
+  "low_note": "Low bilirubin is not a concern.",
+  "high_note": "High bilirubin can cause yellowing of the skin/eyes (jaundice) and needs medical review."
+ },
+ "TSH": {
+  "names": [
+   "\\btsh\\b",
+   "thyroid stimulating hormone"
+  ],
+  "unit": "mIU/L",
+  "range": [
+   0.4,
+   4.0
+  ],
+  "low_note": "Low TSH can suggest an overactive thyroid.",
+  "high_note": "High TSH can suggest an underactive thyroid."
+ },
+ "Sodium": {
+  "names": [
+   "sodium"
+  ],
+  "unit": "mmol/L",
+  "range": [
+   135,
+   145
+  ],
+  "critical": [
+   120,
+   155
+  ],
+  "low_note": "Low sodium can result from fluid imbalance, some medicines or illness.",
+  "high_note": "High sodium commonly indicates dehydration."
+ },
+ "Potassium": {
+  "names": [
+   "potassium"
+  ],
+  "unit": "mmol/L",
+  "range": [
+   3.5,
+   5.1
+  ],
+  "critical": [
+   3.0,
+   6.0
+  ],
+  "low_note": "Low potassium can occur with vomiting, diarrhoea or some medicines and can affect the heart rhythm.",
+  "high_note": "High potassium can affect the heart rhythm and needs prompt medical review."
+ },
+ "Uric Acid": {
+  "names": [
+   "uric acid"
+  ],
+  "unit": "mg/dL",
+  "male": [
+   3.4,
+   7.0
+  ],
+  "female": [
+   2.4,
+   6.0
+  ],
+  "low_note": "Low uric acid is usually not a concern.",
+  "high_note": "High uric acid can lead to gout or kidney stones."
+ },
+ "Calcium": {
+  "names": [
+   "calcium"
+  ],
+  "unit": "mg/dL",
+  "range": [
+   8.6,
+   10.2
+  ],
+  "low_note": "Low calcium can be linked to vitamin D deficiency or other causes.",
+  "high_note": "High calcium has several causes and should be reviewed by a doctor."
+ },
+ "Vitamin D": {
+  "names": [
+   "vitamin d",
+   "25[- ]?(?:oh|hydroxy)",
+   "vit\\.? ?d"
+  ],
+  "unit": "ng/mL",
+  "range": [
+   30,
+   100
+  ],
+  "low_note": "Low vitamin D is very common; sunlight, diet and supplements prescribed by a doctor can help.",
+  "high_note": "Very high vitamin D is usually from excess supplements."
+ },
+ "Ferritin": {
+  "names": [
+   "ferritin"
+  ],
+  "unit": "ng/mL",
+  "male": [
+   24,
+   336
+  ],
+  "female": [
+   11,
+   307
+  ],
+  "low_note": "Low ferritin indicates low iron stores.",
+  "high_note": "High ferritin can reflect inflammation, liver problems or iron overload."
+ }
+}
